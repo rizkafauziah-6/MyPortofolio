@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Katalog Proyek Lengkap oleh Rizka Aulia Fauziah - Web Development, Artificial Intelligence, Mobile Development, IoT, Content Creation, dan Published Books.">
+  <title>All Projects | Rizka Aulia Fauziah</title>
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <div class="app-container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo-container">
+        <a href="index.html" class="logo-link hover-trigger">RAF</a>
+      </div>
+
+      <div class="social-links-vertical">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fauziahrizka06@gmail.com" target="_blank"
+          class="social-link-v hover-trigger" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/fauziahinsight?igsh=bWdmcTZlbzY0dHcw&utm_source=qr" target="_blank"
+          class="social-link-v hover-trigger" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/fauziahrizka" target="_blank" class="social-link-v hover-trigger"
+          aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+        <a href="https://github.com/rizkafauziah-6" target="_blank" class="social-link-v hover-trigger"
+          aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+            </path>
+          </svg>
+        </a>
+        <a href="https://wa.me/6281364993761" target="_blank" class="social-link-v hover-trigger" aria-label="WhatsApp">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.707 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+              fill="currentColor"></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="copyright-vertical">
+        © 2026 RIZKA AULIA FAUZIAH
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content">
+
+      <!-- HERO SECTION -->
+      <section class="hero-section" id="hero">
+        <!-- Top metadata grid -->
+        <div class="hero-meta-row">
+          <div class="meta-item">
+            <p class="meta-label">Portfolio Collection</p>
+            <p class="meta-value">All Works</p>
+          </div>
+          <div class="meta-item">
+            <p class="meta-label">Total Categories</p>
+            <p class="meta-value blue-text">6 Core Paths</p>
+          </div>
+          <div class="meta-item">
+            <p class="meta-label">Interactive Showcases</p>
+            <p class="meta-value blue-text">Swipeable Galleries</p>
+          </div>
+        </div>
+
+        <!-- Main visual/title row -->
+        <div class="hero-main" style="min-height: 380px;">
+          <div class="hero-title-container" style="justify-content: flex-end;">
+            <a href="index.html" class="intro-link hover-trigger reveal"
+              style="margin-bottom: 30px; display: inline-flex; align-items: center; gap: 8px;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              BACK TO HOME
+            </a>
+            <h1 class="hero-title">
+              <span class="white-word reveal">All</span>
+              <span class="blue-word reveal delay-1">Projects</span>
+            </h1>
+          </div>
+          <div class="hero-portrait-container reveal delay-2"
+            style="background-color: #030303; display: flex; align-items: center; justify-content: center; padding: 40px;">
+            <div style="text-align: left; max-width: 320px;">
+              <p class="intro-greeting" style="color: var(--accent-color); font-weight: 700; letter-spacing: 1px;">
+                CATEGORIES</p>
+              <h2 class="intro-name" style="margin-bottom: 15px; border-bottom: none; padding-bottom: 0;">Dual Expertise
+              </h2>
+              <p class="intro-text"
+                style="font-size: 13px; line-height: 1.6; color: var(--muted-color); margin-bottom: 0;">
+                Kompilasi seluruh karya di bidang Rekayasa Perangkat Lunak, Kecerdasan Buatan (AI), Internet of Things,
+                Produksi Kreatif, dan Antologi Buku yang telah dipublikasikan secara nasional.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STICKY CATEGORIES FILTER BAR -->
+      <nav class="projects-filter-wrapper">
+        <div class="projects-filter-container">
+          <button class="filter-btn active" onclick="scrollToSection('web-dev', this)">Web Development</button>
+          <button class="filter-btn" onclick="scrollToSection('ai', this)">Artificial Intelligence</button>
+          <button class="filter-btn" onclick="scrollToSection('mobile-dev', this)">Mobile Development</button>
+          <button class="filter-btn" onclick="scrollToSection('iot', this)">IoT Prototype</button>
+          <button class="filter-btn" onclick="scrollToSection('content', this)">Content Creator</button>
+          <button class="filter-btn" onclick="scrollToSection('books', this)">Published Books</button>
+        </div>
+      </nav>
+
+      <!-- SECTION 1: WEB DEVELOPMENT -->
+      <section class="work-section" id="web-dev">
+        <div class="section-header-row reveal">
+          <span class="section-title-l">01 // Web Development</span>
+          <span class="section-header-link" style="color: var(--muted-color); font-weight: normal;">RESPONSIVE WEB
+            APPLICATIONS</span>
+        </div>
+
+        <div class="work-grid-2col">
+          <!-- Web Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-index">WEB // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/gambar 1.png" alt="Perskom Website Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/gambar 1-1.png" alt="Perskom Website Preview 2"></div>
+                  <div class="carousel-item"><img src="assets/gambar 1-2.png" alt="Perskom Website Preview 3"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Perskom Website</h4>
+              <span class="project-tags">PHP / MySQL / React</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Pusat informasi dan komunikasi Kepramukaan mahasiswa UIN
+                Sunan Gunung Djati Bandung. Information of Excellent</p>
+              <div class="project-actions">
+                <a href="https://persmedia.uinsgd.net/" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  View Project
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Project 2 -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">WEB // 02</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/gambar 2.png" alt="Wukuf Nasional Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/gambar 2-1.png" alt="Wukuf Nasional Preview 2"></div>
+                  <div class="carousel-item"><img src="assets/gambar 2-2.png" alt="Wukuf Nasional Preview 3"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Wukuf Nasional</h4>
+              <span class="project-tags">Laravel / Tailwind / MySQL</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Platform pendaftaran WUKUF,ajang kompetisi kepramukaan
+                berskala nasional yang diselenggarakan oleh Gugusdepan Pramuka UIN Sunan Gunung Djati Bandung.</p>
+              <div class="project-actions">
+                <a href="https://wukufnasional.id/" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  View Project
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Project 3 -->
+          <div class="project-card reveal">
+            <div class="project-index">WEB // 03</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/Web 3.png" alt="Reservasi Kampus Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/web 4.png" alt="Reservasi Kampus Preview 2"></div>
+                  <div class="carousel-item"><img src="assets/web 5.png" alt="Reservasi Kampus Preview 3"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Reservasi Aula Kampus</h4>
+              <span class="project-tags">PHP / Tailwind / MySQL</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Sistem booking online ruang kelas dan laboratorium
+                praktikum terintegrasi guna mengoptimalkan utilitas fasilitas dan menghindari bentrok jadwal.</p>
+              <div class="project-actions">
+                <a href="https://sistem-informasi.alwaysdata.net/" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  View Project
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: ARTIFICIAL INTELLIGENCE -->
+      <section class="work-section" id="ai">
+        <div class="section-header-row reveal">
+          <span class="section-title-l">02 // Artificial Intelligence</span>
+          <span class="section-header-link" style="color: var(--muted-color); font-weight: normal;">MACHINE LEARNING &
+            DEEP LEARNING</span>
+        </div>
+
+        <div class="work-grid-2col">
+          <!-- AI Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-index">AI // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/AI 3.png" alt="Sentiment Analysis Preview 1"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Analisis Sentimen</h4>
+              <span class="project-tags">Python / TensorFlow / NLP</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Pengembangan model Natural Language Processing (NLP)
+                berbasis Long Short-Term Memory (LSTM) untuk melakukan analisis sentimen secara otomatis
+                pada data teks media sosial guna mengidentifikasi dan mengklasifikasikan opini publik berdasarkan
+                kategori sentimen</p>
+              <div class="project-actions">
+                <a href="https://github.com/rizkafauziah-6/analisis_sentimen-shopee" target="_blank"
+                  class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Project 2 -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">AI // 02</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/AI 1.png" alt="Image Classification Preview 1"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Machine Learning</h4>
+              <span class="project-tags">Python / pandas / DecisionTree </span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Pengembangan model machine learning yang mengintegrasikan
+                metode unsupervised learning (clustering) dan supervised learning (klasifikasi) untuk mengelompokkan
+                serta mengklasifikasikan data transaksi secara akurat.</p>
+              <div class="project-actions">
+                <a href="https://github.com/rizkafauziah-6/MachineLearning_Pijak" target="_blank"
+                  class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Project 3 -->
+          <div class="project-card reveal">
+            <div class="project-index">AI // 03</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/AI 4.png" alt="Machine Learning Project Preview 1"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Machine Learning Operations(MLOps)</h4>
+              <span class="project-tags">Python / Grafana/ </span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Merancang dan mengimplementasikan sistem Machine Learning
+                end-to-end dengan pendekatan MLOps yang mencakup data versioning, experiment tracking, deployment model
+                sebagai REST API, containerization,
+                serta monitoring performa model dan sumber daya sistem guna mendukung proses deployment yang andal dan
+                skalabel.</p>
+              <div class="project-actions">
+                <a href="https://github.com/rizkafauziah-6/Eksperimen_SML_Rizka" target="_blank"
+                  class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Project 4 -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">AI // 04</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/capai2.png" alt="CapAI Publication Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/capai1.png" alt="CapAI Publication Preview 2"></div>
+                  <div class="carousel-item"><img src="assets/capai3.png" alt="CapAI Publication Preview 3"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">CapAI</h4>
+              <span class="project-tags">Deep Learning / NLP / Research Paper</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Publikasi riset teknologi mengenai pemanfaatan sistem
+                kecerdasan buatan dalam pemetaan kemampuan di bidang informatika.</p>
+              <div class="project-actions">
+                <a href="https://capai.rizkimauln.com/" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  View Project
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Project 5 -->
+          <div class="project-card reveal">
+            <div class="project-index">AI // 05</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/KaloriCam1.jpeg" alt="KaloriCam Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/KaloriCam2.jpeg" alt="KaloriCam Preview 2"></div>
+                  <div class="carousel-item"><img src="assets/KaloriCam3.jpeg" alt="KaloriCam Preview 3"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">KaloriCam</h4>
+              <span class="project-tags">Computer Vision / EfficientNetV2 </span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Sistem deteksi makanan melalui kamera ponsel
+                pintar untuk memperkirakan asupan kalori harian secara otomatis.</p>
+              <div class="project-actions">
+                <a href="https://kaloricam.rizkimauln.com/login" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  View Project
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Project 6 -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">AI // 06</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/AI 6.png" alt="Water Quality Prediction Preview 1"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Klasifikasi Gambar Cuaca </h4>
+              <span class="project-tags">Python / Scikit-Learn / Random Forest</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Implementasi model Deep Learning berbasis CNN untuk
+                klasifikasi gambar menggunakan dataset pilihan,
+                disertai proses evaluasi performa dan konversi model ke format SavedModel, TensorFlow Lite (TFLite),
+                serta TensorFlow.js (TFJS) guna mendukung deployment pada berbagai platform.
+              <div class="project-actions">
+                <a href="https://github.com/rizkafauziah-6/klasifikasi_gambar" target="_blank"
+                  class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: MOBILE DEVELOPMENT -->
+      <section class="work-section" id="mobile-dev">
+        <div class="section-header-row reveal">
+          <span class="section-title-l">03 // Mobile Development</span>
+          <span class="section-header-link" style="color: var(--muted-color); font-weight: normal;">NATIVE &
+            CROSS-PLATFORM APPS</span>
+        </div>
+
+        <div class="work-grid-2col">
+          <!-- Mobile Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-index">MOBILE // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/Volunteer.jpg" alt="Volunteer Hub Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/Volunter1.jpg" alt="Volunteer Hub Preview 2"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Volunteer Hub</h4>
+              <span class="project-tags">Kotlin/ Firebase</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Aplikasi mobile lintas platform untuk menghubungkan dan
+                mengorganisir relawan dengan organisasi yang mewadahi kegiatan secara nasional.</p>
+              <div class="project-actions">
+                <a href="https://github.com/rizkafauziah-6/VolunteerHubApp" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                  GitHub
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.pam5d.volunteerhub"
+                  class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                  </svg>
+                  Publication
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Project 2 -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">MOBILE // 02</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/skinmatch1.jpg" alt="Skin Match Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/skinmatch2.jpg" alt="Skin Match Preview 2"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Skin Match</h4>
+              <span class="project-tags">Kotlin / Android</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Aplikasi Android pendeteksi tipe kulit wajah
+                secara langsung menggunakan melalui pengisian kuis untuk merekomendasikan skincare yang sesuai dengan
+                jenis kulit.</p>
+              <div class="project-actions">
+                <a href="https://github.com/rizkafauziah-6/Skinmatch" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project AR -->
+          <div class="project-card reveal">
+            <div class="project-index">Project AR // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/tasbee1.jpg" alt="Tasbee AR Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/tasbee2.jpg" alt="Tasbee AR Preview 2"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Tasbee AR Unity App</h4>
+              <span class="project-tags">Unity / Vuforia AR / C#</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Aplikasi pembelajaran interaktif tata cara beribadah
+                berbasis Augmented Reality (AR) 3D menggunakan engine Unity.</p>
+              <div class="project-actions">
+                <a href="https://drive.google.com/file/d/1vOmHBQDEv0M-pcrmOwX11PwnLiEh_ejT/view?usp=drivesdk"
+                  class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  View Project
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: IOT PROTOTYPE -->
+      <section class="work-section" id="iot">
+        <div class="section-header-row reveal">
+          <span class="section-title-l">04 // IoT Prototype</span>
+          <span class="section-header-link" style="color: var(--muted-color); font-weight: normal;">HARDWARE & SMART
+            SYSTEMS</span>
+        </div>
+
+        <div class="work-grid-2col">
+          <!-- IoT Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-index">IOT // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/smartlamp.jpg" alt="Smart Lamp Preview 1"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Smart Lamp</h4>
+              <span class="project-tags">Arduino / ESP8266</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Prototipe sistem lampu pintar terintegrasi mikrokontroler
+                ESP8266 dengan modul otomatisasi berdasarkan deteksi google voice.</p>
+              <div class="project-actions">
+                <a href="https://youtu.be/7P91fskvvHs?si=C_NO_JEEWibNVSsp" target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.95 1.96c1.71.46 8.59.46 8.59.46s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                    </path>
+                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                  </svg>
+                  YouTube
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 5: CONTENT CREATOR -->
+      <section class="work-section" id="content">
+        <div class="section-header-row reveal">
+          <span class="section-title-l">05 // Content Creator</span>
+          <span class="section-header-link" style="color: var(--muted-color); font-weight: normal;">MULTIMEDIA &
+            LIVE
+            STREAM PRODUCTION</span>
+        </div>
+
+        <div class="work-grid-2col">
+          <!-- Video Editing 1 -->
+          <div class="project-card reveal">
+            <div class="project-index">VIDEO EDITING // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/cc 1.jpg" alt="Video Editing 01 Preview"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Video Editing Project 1</h4>
+              <span class="project-tags">CapCut/ Reels</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Hasil editan video pertama yang fokus pada visual
+                storytelling, transisi dinamis, dan sinkronisasi dengan audio.</p>
+              <div class="project-actions">
+                <a href="https://drive.google.com/file/d/1JUbXgs5MCynetDu0vQTzYu0AMn4rlpgz/view?usp=drivesdk"
+                  target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.95 1.96c1.71.46 8.59.46 8.59.46s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                    </path>
+                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                  </svg>
+                  Watch Video
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video Editing 2 -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">VIDEO EDITING // 02</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/cc 2 .jpg" alt="Video Editing 02 Preview"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Video Editing Project 2</h4>
+              <span class="project-tags">Capcut / Reels</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Hasil editan video ketiga dengan format video pendek
+                (shorts/reels) yang dioptimalkan untuk retensi audiens tinggi.</p>
+              <div class="project-actions">
+                <a href="https://drive.google.com/file/d/1KSrhw0-HlqjfWQUHkFwFFSH7BKx7COZ2/view?usp=drivesdk"
+                  target="_blank" class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.95 1.96c1.71.46 8.59.46 8.59.46s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                    </path>
+                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                  </svg>
+                  Watch Video
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video Editing 3 -->
+          <div class="project-card reveal">
+            <div class="project-index">VIDEO EDITING // 03</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/cc 3 .jpg" alt="Video Editing 03 Preview"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Video Editing Project 3</h4>
+              <span class="project-tags">CapCut / Reels</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Hasil editan video ketiga dengan format video pendek
+                (shorts/reels) yang dioptimalkan untuk retensi audiens tinggi.</p>
+              <div class="project-actions">
+                <a href="https://www.instagram.com/reel/DPwCo1CEvN8/?igsh=MTkzM2wwdThidzV6Nw==" target="_blank"
+                  class="project-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.95 1.96c1.71.46 8.59.46 8.59.46s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                    </path>
+                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                  </svg>
+                  Watch Video
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Operator Livestreaming -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">LIVESTREAMING // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/ls1.jpg" alt="Operator Livestreaming Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/ls2.jpg" alt="Operator Livestreaming Preview 2"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Operator Livestreaming</h4>
+              <span class="project-tags">OBS Studio / vMix / Hardware Setup</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Dokumentasi profesional saat bertugas mengelola siaran
+                langsung multi-kamera pada seminar akademik dan acara virtual nasional bersama dengan perspramukauinsgd
+              </p>
+              <div class="project-actions">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: PUBLISHED BOOKS -->
+      <section class="work-section" id="books">
+        <div class="section-header-row reveal">
+          <span class="section-title-l">06 // Published Books</span>
+          <span class="section-header-link" style="color: var(--muted-color); font-weight: normal;">NATIONAL
+            ANTHOLOGIES
+            & POETRY</span>
+        </div>
+
+        <div class="work-grid-2col">
+          <!-- Book Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-index">BOOK // 01</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/SAHL1.jpg" alt="Hari Lain Cover"></div>
+                  <div class="carousel-item"><img src="assets/SAHL2.jpg" alt="Hari Lain Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/SAHL3.jpg" alt="Hari Lain Preview 2"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Selalu Ada Hari Lain</h4>
+              <span class="project-tags">Buku / Antologi Puisi / Creative Writing</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Buku antologi puisi nasional bertema harapan dan
+                keteguhan hati. Mengulas kisah inspiratif tentang bagaimana kebahagiaan akan selalu menemukan jalan
+                kembali di tengah dinamika kehidupan.</p>
+            </div>
+          </div>
+
+          <!-- Book Project 2 -->
+          <div class="project-card reveal delay-1">
+            <div class="project-index">BOOK // 02</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/KHP 1.jpg" alt="Kulabuhkan Hatiku Padamu Cover"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Kulabuhkan Hatiku Padamu</h4>
+              <span class="project-tags">Buku / Antologi Cerpen / Literature</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Buku antologi cerpen yang mengulas esensi
+                pengorbanan,
+                ketulusan, dan hubungan kekeluargaan. Mengisahkan perjalanan emosional dan rasa cinta yang mendalam
+                terhadap sesama makhluk ciptaan Tuhan.</p>
+            </div>
+          </div>
+
+          <!-- Book Project 3 -->
+          <div class="project-card reveal">
+            <div class="project-index">BOOK // 03</div>
+            <div class="project-media-container">
+              <div class="project-carousel">
+                <button class="carousel-arrow carousel-arrow-left" onclick="slideCarousel(this, -1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+                <div class="carousel-track">
+                  <div class="carousel-item"><img src="assets/lindap3.jpg" alt="Lindap Cover"></div>
+                  <div class="carousel-item"><img src="assets/lindap4.jpg" alt="Lindap Preview 1"></div>
+                  <div class="carousel-item"><img src="assets/lindap5.jpg" alt="Lindap Preview 2"></div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" onclick="slideCarousel(this, 1, event)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="project-meta-top">
+              <h4 class="project-title">Lindap</h4>
+              <span class="project-tags">Buku / Antologi Nasional / Esai</span>
+            </div>
+            <div class="project-desc-row" style="flex-direction: column; align-items: flex-start; gap: 15px;">
+              <p class="project-desc" style="max-width: 100%;">Kumpulan tulisan esai naratif reflektif tingkat
+                nasional.
+                Menyuarakan resiliensi mental dan harapan optimis yang tetap menyala di setiap kesempitan hidup
+                remaja
+                era digital.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer-section" id="contact">
+        <div class="footer-cta-row reveal">
+          <h2 class="footer-cta-title">
+            Let's Build
+            <span>Something Extraordinary.</span>
+          </h2>
+          <p class="intro-greeting" style="margin-top: 20px; font-size: 14px;">I'M READY WHEN YOU ARE.</p>
+        </div>
+
+        <div class="footer-details-row">
+          <div class="footer-col reveal">
+            <span class="footer-col-title">Get in Touch</span>
+            <div class="contact-list">
+              <a href="mailto:fauziahrizka06@gmail.com" class="contact-item hover-trigger">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                fauziahrizka06@gmail.com
+              </a>
+              <a href="tel:+6281364993761" class="contact-item hover-trigger">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+                +62 813 6499 3761
+              </a>
+              <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Bandung, Indonesia
+              </div>
+              <a href="https://github.com/rizkafauziah-6" target="_blank" class="contact-item hover-trigger">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                  </path>
+                </svg>
+                github.com/rizkafauziah-6
+              </a>
+              <a href="https://rizkaulia.com" target="_blank" class="contact-item hover-trigger">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                  </path>
+                </svg>
+                rizkaulia.com
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col reveal delay-1">
+            <!-- Empty col for structure spacing matching reference -->
+          </div>
+
+          <div class="footer-col reveal delay-2">
+            <div class="qr-container">
+              <span class="footer-col-title">Let's Connect</span>
+              <div class="qr-box">
+                <img src="assets/qrcode.png" alt="Connect QR Code" class="qr-image">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom-row">
+          <div>© 2026 Rizka Aulia Fauziah. All rights reserved.</div>
+          <div>Designed & Coded with Precision</div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Shared Javascript -->
+  <script src="script.js"></script>
+
+  <!-- Page specific inline JS for Carousel and Scrollspy Navigation -->
+  <script>
+    // Handles manual carousel button clicks
+    function slideCarousel(button, direction, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const carousel = button.closest('.project-carousel');
+      const track = carousel.querySelector('.carousel-track');
+      if (track) {
+        const slideWidth = track.getBoundingClientRect().width;
+        track.scrollBy({
+          left: direction * slideWidth,
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    // Handles category filter navigation jumps
+    function scrollToSection(id, btn) {
+      const el = document.getElementById(id);
+      if (el) {
+        const offset = 70; // sticky header offset
+        const bodyRect = document.body.getBoundingClientRect().top;
+        const elementRect = el.getBoundingClientRect().top;
+        const elementPosition = elementRect - bodyRect;
+        const offsetPosition = elementPosition - offset;
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+      }
+
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    // Active Tab Scrollspy
+    window.addEventListener('scroll', () => {
+      const sections = ['web-dev', 'ai', 'mobile-dev', 'iot', 'content', 'books'];
+      const scrollPos = window.scrollY + 120; // threshold offset
+
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          const top = el.offsetTop;
+          const height = el.offsetHeight;
+          if (scrollPos >= top && scrollPos < top + height) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+              btn.classList.remove('active');
+              if (btn.getAttribute('onclick').includes(id)) {
+                btn.classList.add('active');
+              }
+            });
+          }
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
